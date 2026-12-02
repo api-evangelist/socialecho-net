@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-SocialEcho is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://www.socialecho.net/
+SocialEcho provides an all‑in‑one AI‑powered workspace that lets businesses manage publishing, engagement, social listening, analytics and automation across major social platforms. Teams can schedule posts, monitor brand sentiment, generate insights and run AI‑driven campaigns from a single dashboard.
+
+**Areas:** Social Media Management · AI Content Creation · Multi‑Platform Publishing · Social Monitoring · Analytics · Automation
+
+## SocialEcho on APIs.io
+
+Everything profiled for SocialEcho is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/socialecho-net/](https://apis.io/providers/socialecho-net/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [SocialEcho API](https://apis.io/apis/socialecho-net/socialecho-net-api/) — SocialEcho API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-02); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetRepliesReplyResponse](https://apis.io/schemas/socialecho-net/socialecho-net-get-replies-reply-response/)
+- [GetV1OauthLinksResponse](https://apis.io/schemas/socialecho-net/socialecho-net-get-v1-oauth-links-response/)
+- [PostV1ReportProductAvgRequest](https://apis.io/schemas/socialecho-net/socialecho-net-post-v1-report-product-avg-request/)
+- [PostV1ReportProductDayRequest](https://apis.io/schemas/socialecho-net/socialecho-net-post-v1-report-product-day-request/)
+- [PostV1ReportProductRequest](https://apis.io/schemas/socialecho-net/socialecho-net-post-v1-report-product-request/)
+- [PostV1ReportRequest](https://apis.io/schemas/socialecho-net/socialecho-net-post-v1-report-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Socialecho Net Context](https://apis.io/jsonld/socialecho-net/socialecho-net-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [SocialEcho API Rules](https://apis.io/rules/socialecho-net/socialecho-net-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [SocialEcho Domain Security](https://apis.io/security/socialecho-net/socialecho-net-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [SocialEcho Plans Pricing](https://apis.io/plans/socialecho-net/socialecho-net-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.socialecho.net/)
+- [Documentation](https://help.socialecho.net/docs/socialecho-openapi-docs)
+- [Getting started](https://help.socialecho.net/docs/pmbJDK7J)
+- [Pricing](https://www.socialecho.net/pricing)
+- [Support](https://help.socialecho.net/)
+- [Blog](https://www.socialecho.net/en/blog/)
+- [Terms of service](https://www.socialecho.net/terms/)
+- [Privacy policy](https://www.socialecho.net/privacy/)
+
+## API Evangelist rating
+
+**Kin Score 46.1** — developing · rubric 0.30.0 · scored 2026-12-02
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 48.5 |
+
+**Agent readiness 34.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | derived (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/socialecho-net/](https://apis.io/providers/socialecho-net/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for SocialEcho: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/socialecho-net/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
